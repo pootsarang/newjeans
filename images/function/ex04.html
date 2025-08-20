@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const prices = [1000, 2000, 3000];
+      const names = ["영희", "철수", "민수"];
+      function priceItem(price) {
+        console.log(`${price} → ${price * 1.1}원 (세금 포함)`);
+         names.forEach(nameImoge)
+      }
+      // 1000원 → 1100원 (세금 포함)
+      // 2000원 → 2200원 (세금 포함)
+      // 3000원 → 3300원 (세금 포함)
+      prices.forEach(priceItem);
+    //   names.forEach(function(name){
+    //     console.log(`💘 ${name} 님 반가워요~~ `);
+        
+    //   });
+    function nameImoge(name){
+         console.log(`💘 ${name} 님 반가워요~~ `);
+    }
+    //   names.forEach(nameImoge)
+    </script>
+  </body>
+</html>

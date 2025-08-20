@@ -1,0 +1,104 @@
+@import url("../css/main.css");
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo+Black&family=Asset&family=Bakbak+One&family=Bitcount:wght@100..900&family=Bungee&family=Carlito:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jersey+20+Charted&family=Noto+Sans+KR:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oi&family=Orbitron:wght@400..900&family=Passion+One:wght@400;700;900&family=Rubik+Broken+Fax&family=Rubik+Mono+One&display=swap');
+
+.wrap {
+  position: relative;
+}
+.header {
+  height: 100vh;
+  
+}
+
+.header-top {
+  gap: 20px;
+  
+  position: relative;
+  width: 100%;
+  min-width: 212px;
+  height: 121px;
+  z-index: 9;
+ 
+}
+
+.header-top p {
+  font-size: clamp(20px, 2vw, 30px);
+  font-weight: 600;
+  color: #2954be;
+}
+
+.header-top-txt {
+  display: flex;
+  gap: 109px;
+  
+  width: 55%;
+  max-width: 830px;
+  line-height: 4;
+  margin-left: auto;
+}
+.header-main-txt {
+  width: 40%;
+}
+.header-main-txt h1 {
+  font-family: "Bakbak One", sans-serif;
+  font-size: clamp(120px, 15vw, 280px);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: -15px; /* 글자 간격 */
+  margin: 0; /* 위아래 여백 제거 */
+  line-height: 0.7; /* 줄 간격 딱 맞추기 */
+  color: #2954be;
+}
+
+@media (max-width: 768px) {
+  .header-main-txt h1{
+font-size: clamp(80px, 6.4vw, 120px);
+  }
+  
+}
+
+@media (max-width: 768px) {
+  .header-main-txt h1{
+font-size: clamp(px, 6.5vw, 60px);
+  }
+  
+}
+
+.header-main {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  gap: 3%;
+  width: 100%;
+  height: 100%;
+  padding: 0 15%;
+}
+.header-main-txt p {
+  text-align: center;
+  font-size: clamp(15px, 2.5vw, 45px);
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  letter-spacing: -1px;
+  color: #2954be;
+  white-space: nowrap;
+}
+.header-main-txt {
+  padding-top: 10%;
+  width: 40%;
+}
+
+.header-main-rabbit {
+  width: 50%;
+  min-width: 170px;
+}
+.imgbox {
+  width: 80%;
+  max-width: 600px;
+  height: 100%;
+}
+.imgbox img {
+  width: 100%;
+  display: block;
+  
+}

@@ -1,0 +1,50 @@
+.gallery {
+  text-align: center;
+  margin: 5% auto;
+  width: 90%;   /* 전체 폭 */
+}
+
+.gallery h1 {
+  font-family: "Bakbak One", sans-serif;
+  font-size: clamp(40px, 30vw, 100px);
+  font-weight: 500;
+  color: #2954be;
+  margin-bottom: 3%;
+}
+
+/* 두 개의 스와이퍼 공통 높이(세로 길이 통일) */
+.gallery .galleryswiper {
+  height: clamp(260px, 40vw, 520px);  /* 취향대로 숫자만 조절 */
+   
+}
+
+.swiper-top{
+    margin-bottom: 10%;
+}
+
+
+
+/* Swiper가 높이를 제대로 먹도록 */
+.gallery .galleryswiper .swiper-wrapper,
+.gallery .galleryswiper .swiper-slide {
+  height: 100%;
+}
+
+/* 슬라이드는 이미지 폭만큼 자동으로; 중앙 정렬 */
+.gallery .galleryswiper .swiper-slide {
+  width: auto !important;      /* 핵심: 이미지 가로폭만큼 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0; margin: 0; border: 0;
+}
+
+/* 이미지: 비율 유지, 세로에 딱 맞추기(크롭 없음) */
+.gallery .galleryswiper .swiper-slide img {
+  height: 100%;
+  width: auto;
+  display: block;
+  object-fit: contain;         /* 여백은 좌우에만 최소로 */
+  
+}
+

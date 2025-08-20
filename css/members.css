@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo+Black&family=Asset&family=Bakbak+One&family=Bitcount:wght@100..900&family=Bungee&family=Jersey+20+Charted&family=Noto+Sans+KR:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oi&family=Orbitron:wght@400..900&family=Passion+One:wght@400;700;900&family=Rubik+Broken+Fax&family=Rubik+Mono+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo+Black&family=Asset&family=Bakbak+One&family=Bitcount:wght@100..900&family=Bungee&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jersey+20+Charted&family=Noto+Sans+KR:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oi&family=Orbitron:wght@400..900&family=Passion+One:wght@400;700;900&family=Rubik+Broken+Fax&family=Rubik+Mono+One&display=swap");
+
+.section-member {
+  margin: auto;
+  position: relative;
+  height: 200vh;
+
+}
+
+.section-member h1 {
+  font-family: "Bakbak One", sans-serif;
+  font-size: clamp(40px, 30vw, 100px);
+  font-weight: 500;
+  color: #2954be;
+  margin-left: 40%;
+  margin-top: 1%;
+}
+
+.member-imggroup-1,
+.member-imggroup-2 {
+  width: 80%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.member-imggroup-2 {
+  margin-top: 3%; /* 화면 높이/폭 비례 여백 */
+}
+
+
+.member-img img {
+  width: 100%;
+  height: auto;           /* 이미지 비율 유지 */
+  aspect-ratio: 3 / 4;   /* 원하는 비율 (예: 3:4, 1:1 등) */
+  object-fit: cover;     /* 박스 꽉 채우면서 크롭 */  /* 이미지 전체 표시 (짤림 방지) */
+  /* background: #ffffff;    여백 배경색 */
+}
+
+
+
+.member-img {
+  display: inline-block;
+  width: 30%;
+  margin: 1%;
+  vertical-align: top;
+  position: relative;   /* comment-img 위치 기준점 */
+}
+
+.member-img.on-top {
+  z-index: 9999;
+}
+
+
+.comment-img {
+  position: absolute;   /* 멤버 이미지 위에 고정 */
+  top: 10%;             /* 사진 위에서 10% 위치 (원하는 값으로 조절) */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 130%;          /* 네가 준 크기 유지 */
+  aspect-ratio: 3 / 1;  /* 동일한 비율 유지 */
+  opacity: 0;
+  visibility: hidden;
+}
+
+.comment-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;  /* 짤림 없이 비율 유지 */
+  display: block;
+}
+
+
+.member-img p{
+  text-align: center;
+  font-size: clamp(15px, 2.5vw, 45px);
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  letter-spacing: -1px;
+  color: #000000;
+  white-space: nowrap;
+  margin-top: 4%;
+}
+
+.member-scroll{
+  margin-top: 3%;
+  font-size: clamp(15px, 2.5vw, 30px);
+  color: #2954be;
+  white-space: nowrap;
+}
+
+/* 민지 코멘트 위치 */
+#minji {
+  position: absolute;
+  top: -100%;
+    left: 70%;
+  transform: translateX(-50%);
+}
+
+/* 하니 코멘트 위치 */
+#hani {
+  position: absolute;
+  top: 33%;
+    left: 10%;
+  transform: translateX(-50%);
+}
+
+/* 다니엘 코멘트 위치 */
+#daniel {
+  position: absolute;
+  bottom: -123%;
+    left: 92%;
+  transform: translateX(-50%);
+}
+
+/* 해린 */
+#haerin {
+  position: absolute;
+  top: 135%;
+    left: 5%;
+  transform: translateX(-50%);
+}
+
+/* 혜인 */
+#hyein {
+  position: absolute;
+  bottom: -17%;
+    left: 99%;
+  transform: translateX(-50%);
+}
+
+.member-img-1:hover .comment-img { opacity: 1; visibility: visible; } /* minji */
+.member-img-2:hover .comment-img { opacity: 1; visibility: visible; } /* hani  */
+.member-img-3:hover .comment-img { opacity: 1; visibility: visible; } /* daniel*/
+.member-img-4:hover .comment-img { opacity: 1; visibility: visible; } /* haerin*/
+.member-img-5:hover .comment-img { opacity: 1; visibility: visible; } /* hyein */

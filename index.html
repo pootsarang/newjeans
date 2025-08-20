@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/members.css" />
+    <link rel="stylesheet" href="css/info.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
+    <link rel="stylesheet" href="css/footer.css">
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/gallery.js"></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <!-- 헤더 부분 -->
+      <header class="header">
+        <!-- 헤더 상단 -->
+        <div class="header-top">
+          <div class="header-top-txt">
+            <a href="#"><p>HOME</p></a>
+            <a href="#"><p>MEMBERS</p></a>
+            <a href="#"><p>INFO</p></a>
+            <a href="#"><p>GALLERY</p></a>
+          </div>
+        </div>
+        <!-- 헤더 메인 영역 -->
+        <div class="header-main">
+          <!-- 토끼 사진 영역 -->
+          <div class="header-main-rabbit">
+            <div class="imgbox">
+              <img src="./images/rabbit.png" alt="헤더 토끼" />
+            </div>
+          </div>
+          <!-- 글자영역 -->
+          <div class="header-main-txt">
+            <h1 class="header-main-txt-1">New</h1>
+            <h1 class="header-main-txt-2">Jeans</h1>
+            <p>
+              Meet our teeange-girls。
+              <br />
+              Out now, NewJeans!
+            </p>
+          </div>
+        </div>
+      </header>
+
+      <!-- 멤버 부분 -->
+      <div class="section-member">
+        <!-- 멤버 로고 -->
+        <h1>MEMBERS</h1>
+        <!-- 멤버 이미지 -->
+        <div class="member-imggroup-1">
+          <div class="member-img member-img-1">
+            <img src="./images/minji.png" alt="뉴진스 민지" />
+            <p>minji</p>
+            <div class="comment-img">
+              <img src="./images/comment-minji.png" id="minji" alt="" />
+            </div>
+          </div>
+
+          <div class="member-img member-img-2">
+            <img src="./images/hani.png" alt="뉴진스 하니" />
+            <p>hani</p>
+            <div class="comment-img">
+              <img src="./images/comment-hani.png" id="hani" alt="" />
+            </div>
+          </div>
+
+          <div class="member-img member-img-3">
+            <img src="./images/daniel.png" alt="뉴진스 다니엘" />
+            <p>daniel</p>
+            <div class="comment-img">
+              <img src="./images/comment-daniel.png" id="daniel" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <div class="member-imggroup-2">
+          <div class="member-img member-img-4">
+            <img src="./images/haerin.png" alt="뉴진스 해린" />
+            <p>haerin</p>
+            <div class="comment-img">
+              <img src="./images/comment-haerin.png" id="haerin" alt="" />
+            </div>
+          </div>
+          <div class="member-img member-img-5" >
+            <img src="./images/hyein.png" alt="뉴진스 혜인" />
+            <p>hyein</p>
+            <div class="comment-img">
+              <img src="./images/comment-hyein.png" id="hyein" alt="" />
+            </div>
+          </div>
+
+          <div class="member-scroll">
+            <p>From. NewJeans: 지금 바로 스크롤해서 우리 앨범 구경해 봐!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 인포 부분 -->
+      <div class="section-info">
+        <!-- 인포 제목 -->
+        <div class="info-txt">
+          <h1>INFO</h1>
+          <p>NewJeans First EP ‘New Jeans</p>
+        </div>
+        <!-- 인포 앨범 사진 부분 -->
+        <div class="info-photo">
+          <div class="info-photo-img">
+            <img src="./images/album1.png" alt="앨범 접힌 버전" />
+          </div>
+          <div class="info-photo-img">
+            <img src="./images/album2.png" alt="앨범 접힌 버전" />
+          </div>
+        </div>
+        <!-- 트랙리스트 부분 전체 -->
+        <div class="info-tracklist">
+          <!-- 트랙리스트 -->
+          <div class="tracklist">
+            <p>Tracklist</p>
+            <!-- 앨범 이름 -->
+            <div class="tracklist-album">
+              <p>Attention</p>
+              <p>Hype boy</p>
+              <p>Cookie</p>
+              <p>Hurt</p>
+            </div>
+            <!-- mp3 부분 -->
+            <div class="mp3-imgbox">
+              <img
+                src="./images/tracklist-attention.png"
+                alt="엠피쓰리 어텐션"
+              />
+            </div>
+
+            <!-- 앨범 설명 부분 전체 -->
+            <div class="info-albumdesc">
+              <!-- 왼쪽 -->
+              <div class="albumdesc-left">
+                <!-- 제목 -->
+                <p id="title">Attention</p>
+                <!-- 시간 -->
+                <p id="time">3' 00"</p>
+                <!-- 타이틀 -->
+                <p id="titleornot">title</p>
+              </div>
+              <div class="albumdesc-right">
+                <!-- 설명 -->
+                <p>
+                  Minor와 Major를 오가는 키 체인지만큼이나 두근대는 마음을
+                  당당히 <br />표현한 곡. 감각적이고 리드미컬한 도입부의
+                  그루브감에 이어, <br />이에 대비되는 멤버들의 풍성하고 청량한
+                  화음이 담긴 후렴구가 <br />인상적이고, 오묘한 그루브가
+                  느껴지는 비트가 포인트이다.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 갤러리 부분 -->
+      <section class="gallery">
+        <!-- 갤러리 로고 -->
+        <h1>GALLERY</h1>
+        <!-- 갤러리 사진 -->
+        <!-- Swiper -->
+        <div class="swiper galleryswiper  swiper-top">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="./images/gallery-1.png" alt="갤러리-민지" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./images/gallery-2.png" alt="갤러리-민지해린" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./images/gallery-3.png" alt="갤러리-하니-1" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./images/gallery-4.png" alt="갤러리-하니-2" />
+            </div>
+          </div>
+          <div class="swiper-scrollbar"></div>
+        </div>
+
+        <div class="swiper galleryswiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="./images/gallery-5.png" alt="갤러리-발 사진" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./images/gallery-6.png" alt="갤러리-파도 사진" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./images/gallery-7.png" alt="갤러리-단체 사진" />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="./images/gallery-8.png"
+                alt="갤러리-바다 들어가는 사진"
+              />
+            </div>
+          </div>
+          <div class="swiper-scrollbar"></div>
+        </div>
+      </section>
+
+      <!-- 푸터 부분 -->
+       <footer class="footer">
+        
+       </footer>
+    </div>
+  </body>
+</html>

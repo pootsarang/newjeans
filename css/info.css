@@ -1,0 +1,103 @@
+.section-info {
+  height: 210vh;
+}
+
+.info-txt h1 {
+  font-family: "Bakbak One", sans-serif;
+  font-size: clamp(40px, 30vw, 100px);
+  font-weight: 500;
+  color: #2954be;
+  text-align: center;
+}
+
+.info-txt p {
+  text-align: center;
+  font-size: clamp(15px, 2.5vw, 45px);
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  letter-spacing: -1px;
+  color: #2954be;
+  white-space: nowrap;
+}
+
+.info-photo {
+  margin: 5% auto;
+  width: 50%;
+  min-width: 320px;
+  display: flex;
+}
+
+.info-photo-img img {
+  width: 100%;
+}
+
+.tracklist {
+  margin: 8% auto;
+   font-size: clamp(15px, 2.3vw, 45px);
+   font-weight: 300;
+  width: 15%;
+  color: #2954be;
+  text-align: center;
+}
+
+.tracklist-album {
+  gap: 10%;
+  margin-left: -40%;
+  margin-top: 5%;
+  display: flex;
+  font-size: clamp(15px, 1.5vw, 45px);
+  text-align: center;
+  white-space: nowrap;
+  color: #4A4A4A;
+}
+
+.mp3-imgbox{
+  width: 400%;
+  height: 40%;
+  margin-top: 18%;
+  margin-left: -150%;
+}
+
+.mp3-imgbox img{
+  width: 70%;
+  min-width: 320px;
+}
+
+.info-albumdesc{
+  color: #6B7BB0;
+  margin-top: 15%;
+  display: flex;
+  margin-left: -80%;
+  text-align: left;
+  gap: 15%;
+}
+
+.albumdesc-left > p{
+  font-family: "Carlito", sans-serif;
+  font-weight: 700;
+}
+
+.albumdesc-right{
+  width: 50%;
+  font-family: "Carlito", sans-serif;
+  font-weight: 700;
+  font-size: clamp(13px, 5vw, 18px);
+}
+
+.albumdesc-right p{
+  width: 80%;
+  white-space: nowrap;
+  line-height: 3rem;
+  font-size: clamp(15px, 1.5vw, 20px);
+}
+
+#title{
+  font-size: clamp(20px, 3vw, 45px);
+}
+
+#time{
+  font-size: clamp(15px, 2vw, 30px);
+}
+
+
+
